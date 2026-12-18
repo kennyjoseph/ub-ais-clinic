@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>
+      <strong>{{ site.title }}</strong><br>
+      A program of the <a href="{{ site.department_url }}">{{ site.department_name }}</a>, University at Buffalo.<br>
+      Serving Western and Upstate New York.
+    </p>
+    <p>
+      {{ site.department.address }}<br>
+      <a href="mailto:{{ site.department.email }}">{{ site.department.email }}</a> · {{ site.department.phone }} ·
+      <a href="{{ site.department.linkedin }}">LinkedIn</a>
+    </p>
+    <p>
+      Partnership questions:<br>{{ site.contact.name }}, {{ site.contact.title }}<br>
+      <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a> · {{ site.contact.phone }}
+    </p>
+  </div>
+</footer>

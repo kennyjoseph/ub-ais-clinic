@@ -1,0 +1,52 @@
+title: UB AIS Clinic
+tagline: Practical, responsible AI support for Western New York organizations
+description: >-
+  The UB AIS Clinic, run by the Department of AI and Society (AIS) at the
+  University at Buffalo, partners with nonprofits, schools, public agencies, and small
+  businesses across Western and Upstate New York.
+
+# If the site is served from https://<user>.github.io/<repo>/, set baseurl to "/<repo>".
+# If it uses a custom domain or a <user>.github.io repo, leave it empty.
+baseurl: "/ub-ais-clinic"
+url: "https://kennyjoseph.github.io"
+
+department_name: Department of AI and Society
+department_url: https://engineering.buffalo.edu/ai-society.html
+department:
+  address: 454 Baldy Hall, 205 Founders Promenade, Buffalo, NY 14260
+  phone: (716) 645-4746
+  email: ais-dept@buffalo.edu
+  linkedin: https://www.linkedin.com/company/university-at-buffalo-department-of-ai-and-society/
+
+contact:
+  name: Laura Hill Rao
+  title: Community Outreach Coordinator
+  email: lahill@buffalo.edu
+  phone: (716) 645-8668
+
+# Interest form. GitHub Pages cannot process form submissions, so the form
+# posts to an outside service. Create a free form at https://formspree.io and
+# paste its endpoint below (it looks like https://formspree.io/f/abcdwxyz).
+# Until this is set, the form page shows an email fallback instead.
+form_endpoint: ""
+
+nav:
+  - title: About
+    url: /
+  - title: What we do
+    url: /services/
+  - title: For organizations
+    url: /partners/
+  - title: For students
+    url: /students/
+  - title: People
+    url: /people/
+  - title: Get involved
+    url: /get-involved/
+
+exclude:
+  - "*.docx"
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

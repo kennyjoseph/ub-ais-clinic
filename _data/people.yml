@@ -1,0 +1,98 @@
+# People shown on the People page, by group.
+# Source: https://engineering.buffalo.edu/ai-society/people/faculty_directory.html (Dec 2026)
+# 'people' is the main list (faculty and staff); 'affiliated' is a short list below it.
+# Lists are shown sorted by last_name (use plain ASCII, e.g. Bohlen for Böhlen).
+# Fields: name, last_name, role, url (bio page), photo (assets/img/...), email, bio (research interests)
+#
+# TODO: trim to the faculty actually involved in the clinic.
+
+people:
+  - name: Atri Rudra
+    last_name: Rudra
+    role: Professor and Inaugural Chair, Department of AI and Society; Katherine Johnson Chair in AI
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/rudra-atri.html
+    photo: /assets/img/rudra.jpg
+    email: atri@buffalo.edu
+    bio: "Research: society and computing; structured linear algebra; coding theory; database algorithms."
+
+  - name: Kenneth Joseph
+    last_name: Joseph
+    role: Associate Professor, Department of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/joseph-kenneth.html
+    photo: /assets/img/joseph.png
+    email: kjoseph@buffalo.edu
+    bio: "Research: the dynamics and cognitive representations of stereotypes and prejudice, and how they relate to social structure and behavior."
+
+  - name: Joy Ming
+    last_name: Ming
+    role: Assistant Professor, Department of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/ming-joy.html
+    photo: /assets/img/ming.jpg
+    email: jming@buffalo.edu
+    bio: "Research: labor tech; critical and responsible AI; community-engaged design; data solidarity; care work."
+
+  - name: Kristen R. Moore
+    last_name: Moore
+    role: Professor, Department of AI and Society and Department of English
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/moore-kristen.html
+    photo: /assets/img/moore.jpg
+    email: krmoore@buffalo.edu
+    bio: "Research: technical and engineering communication; justice, equity, diversity and inclusion in higher education."
+
+  - name: Sarah F. Muldoon
+    last_name: Muldoon
+    role: Associate Professor, Department of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/muldoon-sarah.html
+    photo: /assets/img/muldoon.jpg
+    email: smuldoon@buffalo.edu
+    bio: "Research: network neuroscience and complex systems."
+
+  - name: Hyeyoung Ryu
+    last_name: Ryu
+    role: Assistant Professor, Department of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/ryu-hyeyoung.html
+    photo: /assets/img/ryu.png
+    email: hryu4@buffalo.edu
+
+
+  - name: Laura Hill Rao
+    last_name: Hill Rao
+    role: Community Outreach Coordinator, Department of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/staff_directory.host.html/content/shared/engineering/ai-society/profiles/staff/hill-rao-laura.html
+    photo: /assets/img/hill-rao.png
+    email: lahill@buffalo.edu
+    bio: First point of contact for community partners.
+
+affiliated:
+  - name: Katerina Bezrukova
+    last_name: Bezrukova
+    role: Associate Professor, Organization and Human Resources, School of Management
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/bezrukova-katerina.html
+  - name: Marc Böhlen
+    last_name: Bohlen
+    role: Professor, Department of Art
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/bohlen-marc.html
+  - name: Jeff Good
+    last_name: Good
+    role: Professor, Department of Linguistics; Associate Dean for Academic Affairs, CAS
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/good-jeff.html
+  - name: Sameer Honwad
+    last_name: Honwad
+    role: Department of Learning and Instruction, Graduate School of Education
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/honwad-sameer.html
+  - name: Lindsay Brandon Hunter
+    last_name: Hunter
+    role: Associate Professor, Department of Theatre and Dance
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/hunter-lindsay-brandon.html
+  - name: JoAnn S. Lee
+    last_name: Lee
+    role: Associate Professor, School of Social Work
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/lee-joann-s.html
+  - name: Terry Leitch
+    last_name: Leitch
+    role: Adjunct Assistant Professor of AI and Society
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/leitch-terry.html
+  - name: Mark Shepard
+    last_name: Shepard
+    role: Professor, Department of Architecture
+    url: https://engineering.buffalo.edu/ai-society/people/affiliated-faculty.host.html/content/shared/engineering/ai-society/profiles/faculty/affiliated-faculty/shepard-mark.html

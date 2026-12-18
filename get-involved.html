@@ -1,0 +1,86 @@
+---
+layout: default
+title: Get involved
+permalink: /get-involved/
+---
+
+<p class="lede">Interested in working with the UB AIS Clinic? Tell us a little about your organization, your goals, and how you'd like to get involved. You don't need a specific project in mind. We're happy to explore ideas together.</p>
+
+<p>We currently serve organizations in Western and Upstate New York. For questions, contact {{ site.contact.name }} at <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a> or {{ site.contact.phone }}.</p>
+
+{% if site.form_endpoint == "" %}
+<p class="note"><strong>Note:</strong> Online submission isn't connected yet. For now, please email
+<a href="mailto:{{ site.contact.email }}?subject=UB%20AI%20Clinic%20interest">{{ site.contact.email }}</a> with the information below.</p>
+{% endif %}
+
+<form class="interest" action="{{ site.form_endpoint }}" method="POST">
+  <input type="hidden" name="_subject" value="UB AIS Clinic: new interest form submission">
+
+  <div class="field">
+    <label for="name">Your name <span class="req">*</span></label>
+    <input type="text" id="name" name="name" required autocomplete="name">
+  </div>
+
+  <div class="field">
+    <label for="org">Organization name</label>
+    <input type="text" id="org" name="organization" autocomplete="organization">
+  </div>
+
+  <div class="field">
+    <label for="email">Email address <span class="req">*</span></label>
+    <input type="email" id="email" name="email" required autocomplete="email">
+  </div>
+
+  <div class="field">
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" autocomplete="tel">
+  </div>
+
+  <div class="field">
+    <label for="role">Which best describes you? <span class="req">*</span></label>
+    <select id="role" name="role" required>
+      <option value="">Choose one…</option>
+      <option>Nonprofit or community organization</option>
+      <option>K–12 school or educator</option>
+      <option>Government or public agency</option>
+      <option>Small business</option>
+      <option>I'm a UB student</option>
+      <option>UB faculty or staff</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="location">City / county</label>
+    <input type="text" id="location" name="location" placeholder="e.g., Buffalo, Erie County">
+  </div>
+
+  <fieldset>
+    <legend>What are you interested in? <span class="hint">(select all that apply)</span></legend>
+    <label><input type="checkbox" name="interests[]" value="Needs assessment"> Figuring out whether/where AI fits (needs assessment)</label>
+    <label><input type="checkbox" name="interests[]" value="Staff training"> Staff training or workshops</label>
+    <label><input type="checkbox" name="interests[]" value="AI policy"> Developing an AI-use policy</label>
+    <label><input type="checkbox" name="interests[]" value="Local models"> Small, local AI models / keeping data in-house</label>
+    <label><input type="checkbox" name="interests[]" value="Data and evaluation"> Data analysis, research, or program evaluation</label>
+    <label><input type="checkbox" name="interests[]" value="Student capstone"> Student capstone project</label>
+    <label><input type="checkbox" name="interests[]" value="Course project"> Course-based project</label>
+    <label><input type="checkbox" name="interests[]" value="Research collaboration"> Research collaboration</label>
+    <label><input type="checkbox" name="interests[]" value="Volunteer/events"> Volunteer opportunities or events</label>
+    <label><input type="checkbox" name="interests[]" value="Other"> Other</label>
+  </fieldset>
+
+  <div class="field">
+    <label for="project">Do you have a particular project or challenge in mind? If so, please describe it.</label>
+    <textarea id="project" name="project"></textarea>
+  </div>
+
+  <div class="field">
+    <label for="questions">Questions for us, or anything else you'd like us to know?</label>
+    <textarea id="questions" name="questions"></textarea>
+  </div>
+
+  <!-- spam honeypot (Formspree convention) -->
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+  <button class="button" type="submit"{% if site.form_endpoint == "" %} disabled title="Online submission not yet configured"{% endif %}>Submit</button>
+</form>
