@@ -18,6 +18,9 @@ department:
   email: ais-dept@buffalo.edu
   linkedin: https://www.linkedin.com/company/university-at-buffalo-department-of-ai-and-society/
 
+# Placeholder address used on the Interested? page (TODO: replace with the real clinic address)
+clinic_email: aisclinic@buffalo.edu
+
 contact:
   name: Laura Hill Rao
   title: Community Outreach Coordinator

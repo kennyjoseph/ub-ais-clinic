@@ -7,11 +7,11 @@ redirect_from: /get-involved/
 
 <p class="lede">Think the UB AIS Clinic might be useful to your organization? Tell us a little about who you are and what's on your mind. You don't need a specific project in mind. We're happy to explore ideas together.</p>
 
-<p>We currently serve organizations in Western and Upstate New York. For questions, contact {{ site.contact.name }} at <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a> or {{ site.contact.phone }}.</p>
+<p>We currently serve organizations in Western and Upstate New York. Questions? Email us at <a href="mailto:{{ site.clinic_email }}">{{ site.clinic_email }}</a>.</p>
 
 {% if site.form_endpoint == "" %}
 <p class="note"><strong>Note:</strong> Online submission isn't connected yet. For now, please email
-<a href="mailto:{{ site.contact.email }}?subject=UB%20AI%20Clinic%20interest">{{ site.contact.email }}</a> with the information below.</p>
+<a href="mailto:{{ site.clinic_email }}?subject=UB%20AIS%20Clinic%20interest">{{ site.clinic_email }}</a> with the information below.</p>
 {% endif %}
 
 <form class="interest" action="{{ site.form_endpoint }}" method="POST">
