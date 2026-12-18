@@ -33,6 +33,7 @@ plugins:
 
 exclude:
   - "*.docx"
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - README.md
