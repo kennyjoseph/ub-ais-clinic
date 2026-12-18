@@ -4,7 +4,7 @@ title: People
 permalink: /people/
 ---
 
-<p class="lede">The UB AIS Clinic is run by the <a href="{{ site.department_url }}">{{ site.department_name }}</a> at the University at Buffalo, working alongside UB students. Names link to full profiles.</p>
+<p class="lede">The UB AIS Clinic is run by the <a href="{{ site.department_url }}">{{ site.department_name }}</a> at the University at Buffalo, working alongside UB students.</p>
 
 <div class="people">
 {% assign sorted = site.data.people.people | sort: 'last_name' %}{% for p in sorted %}{% include person.html p=p %}{% endfor %}
