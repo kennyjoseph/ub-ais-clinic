@@ -10,7 +10,7 @@ A small Jekyll site, built to be hosted on GitHub Pages.
 | Page text | `index.md`, `services.md`, `projects.md`, `students.md` |
 | Interest form | `interested.html` |
 | Menu | `_data/nav.yml` |
-| Site title, contact info, form endpoint | `_config.yml` |
+| Site title, clinic email, form endpoint | `_config.yml` |
 | Look and feel | `assets/css/site.css` |
 
 ## Turning on the interest form

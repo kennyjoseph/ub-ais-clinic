@@ -18,14 +18,8 @@ department:
   email: ais-dept@buffalo.edu
   linkedin: https://www.linkedin.com/company/university-at-buffalo-department-of-ai-and-society/
 
-# Placeholder address used on the Interested? page (TODO: replace with the real clinic address)
+# Clinic contact email, used in the footer and on the Interested? page (placeholder for now)
 clinic_email: aisclinic@buffalo.edu
-
-contact:
-  name: Laura Hill Rao
-  title: Community Outreach Coordinator
-  email: lahill@buffalo.edu
-  phone: (716) 645-8668
 
 # Interest form. GitHub Pages cannot process form submissions, so the form
 # posts to an outside service. Create a free form at https://formspree.io and
