@@ -22,7 +22,7 @@ For now the clinic serves organizations in **Western New York and the broader Up
 - Local government and public agencies
 - Small businesses and community groups
 
-You don't need a specific project in mind, or any technical background. Many of our conversations start with "We keep hearing about AI and don't know where to begin."
+You don't need a specific project in mind, or any technical background. A good conversation can start with "We keep hearing about AI and don't know where to begin."
 
 ## How it works
 
@@ -45,6 +45,6 @@ You don't need a specific project in mind, or any technical background. Many of 
 
 Community engagement is a collaboration between universities and their communities for the mutually beneficial exchange of knowledge and resources, built on partnership and reciprocity.<sup><a href="#fn1" id="ref1">1</a></sup> The clinic follows that model. Organizations get expertise and hands-on support. Students gain real-world experience, and faculty learn how AI is affecting the communities around us.
 
-[See what we do &rarr;]({{ '/services/' | relative_url }})
+[See how we might help &rarr;]({{ '/services/' | relative_url }})
 
 <p style="font-size:.85rem;color:#666" id="fn1"><sup>1</sup> Adapted from the Carnegie Foundation for the Advancement of Teaching, Community Engagement Classification.</p>
