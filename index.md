@@ -24,6 +24,8 @@ For now the clinic serves organizations in **Western New York and the broader Up
 
 You don't need a specific project in mind, or any technical background. You might be just starting to think about AI, or you might already be using it and running into questions. A good conversation can start with "We keep hearing about AI and don't know where to begin" or "We rolled out an AI tool and aren't sure it's working."
 
+**We're starting small.** The clinic is new and run by a small team, so for now we can only take on a limited number of projects. We'll read every message we receive. If we can't take on your project right away, we'll let you know, and where we can, we'll point you toward other resources or keep you in mind as we grow.
+
 ## How it works
 
 <div class="cards">

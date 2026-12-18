@@ -5,3 +5,7 @@ vendor/
 Gemfile.lock
 .DS_Store
 ~$*.docx
+
+# data files (not part of the website)
+*.jsonl
+*.jsonl.gz
