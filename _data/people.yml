@@ -21,11 +21,7 @@ people:
     url: https://engineering.buffalo.edu/ai-society/people/faculty_directory.host.html/content/shared/engineering/ai-society/profiles/faculty/joseph-kenneth.html
     photo: /assets/img/joseph.png
     email: kjoseph@buffalo.edu
-    bio: >-
-      Directs the <a href="https://cse.buffalo.edu/cubelab/">computation and equity lab (cubelab)</a>.
-      Research: understanding and addressing social inequality through new measures, models, and
-      computational tools, including what small, local, open-source AI should look like to increase
-      care, connection, and equity.
+    bio: "Research: understanding and addressing social inequality through new measures, models, and computational tools."
 
   - name: Joy Ming
     last_name: Ming
