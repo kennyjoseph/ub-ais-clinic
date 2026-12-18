@@ -33,11 +33,14 @@ a:hover { color: var(--ub-blue-dark); }
 
 /* Header */
 .site-header { background: var(--ub-blue); color: #fff; }
-.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-top: 1rem; padding-bottom: 1rem; }
+/* Name on top, menu on its own row: same layout on every page and width */
+.header-inner { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; padding-top: 1rem; padding-bottom: .75rem; }
 .brand { color: #fff; text-decoration: none; line-height: 1.2; }
 .brand:hover { color: #fff; }
 .brand-ub { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
 .brand-name { display: block; font-size: 1.4rem; font-weight: 700; }
+.site-header nav { align-self: stretch; }
+.site-header nav ul { max-width: none; }
 .site-header nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
 .site-header nav a { color: #fff; text-decoration: none; font-weight: 500; padding: .2rem 0; border-bottom: 2px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { border-bottom-color: #fff; color: #fff; }

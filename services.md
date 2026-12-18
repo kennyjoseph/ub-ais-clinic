@@ -2,17 +2,22 @@
 layout: default
 title: How we might help
 permalink: /services/
+redirect_from: /partners/
 ---
 
-<p class="lede">The clinic is just getting started, and we expect each project to be shaped by the organization we're working with. Below are some areas where we think we might be able to help. They're starting points for a conversation, not a fixed menu.</p>
+<p class="lede">The clinic is just getting started, and we expect each project to be shaped by the organization we're working with. Below are some areas where we think we might be able to help, and some ways we might work together. They're starting points for a conversation, not a fixed menu.</p>
 
 Not sure which of these fits? That's normal. [Reach out]({{ '/interested/' | relative_url }}) and we'll figure it out together.
 
-## Figuring out where AI fits, if anywhere
+Our partnerships are built on collaboration, reciprocity, and a shared commitment to positive community impact. Working with us, organizations can gain fresh ideas, explore what AI can and can't do for them, connect with future talent, and help educate socially responsible AI leaders.
+
+## Areas where we might help
+
+### Figuring out where AI fits, if anywhere
 
 Before adopting any tool, it helps to understand where AI might genuinely help, where it might cause harm, and what your staff and clients actually need. We could work with you to map your workflows and goals, and to think through **whether an AI tool is appropriate for your organization** at all.
 
-## Staff training and workshops
+### Staff training and workshops
 
 Organizations are getting very different signals about AI. Some funders and agencies prohibit its use, while others encourage staff to use it wherever it helps. Workshops might cover:
 
@@ -21,15 +26,15 @@ Organizations are getting very different signals about AI. Some funders and agen
 - Hands-on practice with tools relevant to your work
 - AI literacy for the clients, students, or communities you serve
 
-## AI policies and guidelines
+### AI policies and guidelines
 
 We might help you draft a practical AI-use policy: what's allowed, what isn't, how to protect privacy, and how to stay consistent with funder and regulatory requirements.
 
-## Small, local AI models
+### Small, local AI models
 
 Some organizations can't, or shouldn't, send their data to commercial AI services. One idea we're exploring is using New York's **Empire AI** computing resources to build small, purpose-built models that could run on your own systems, so your data stays with you.
 
-## Data, research, and evaluation
+### Data, research, and evaluation
 
 Possible projects include:
 
@@ -38,7 +43,7 @@ Possible projects include:
 - Exploring public datasets on health, education, housing, or workforce trends
 - Grant research and data-collection support
 
-## Tools and resources
+### Tools and resources
 
 Other possibilities include:
 
@@ -47,10 +52,39 @@ Other possibilities include:
 - Accessible communication, outreach, and educational materials
 - Curriculum support for educators thinking about how to teach AI
 
-## Workforce development
+### Workforce development
 
 AI is changing what jobs require. We'd be interested in working with organizations that serve job seekers, students, or clients to think about professional and workforce development around AI.
 
+## Ways we might work together
+
+### Faculty-led clinic projects
+Faculty might work with you on a specific need, such as one of the areas above. Projects could be remote, in person, or a mix of both.
+
+### Student capstone projects
+In the undergraduate and graduate capstone courses, student teams take on semester-long projects that address organizational or community challenges. Partners help define project goals, give feedback during the semester, and attend final presentations. Projects might produce research findings, recommendations, prototypes, educational resources, or AI-enabled tools tailored to your organization.
+
+### Course-based projects
+Shorter projects embedded in AI and Society courses, such as creating educational resources, designing surveys or interview tools, or prototyping a solution to a local challenge.
+
+### Community-engaged research
+Faculty and students might partner with you on research into the social impacts of AI. Community partners help identify challenges, shape research questions, contribute expertise, and decide how findings are interpreted and used, so the research stays responsive to community needs.
+
+### Events and volunteering
+Students and faculty might help with one-time events or ongoing activities such as outreach, educational programming, and pop-up workshops. Partners are always invited to department events, including open houses, workshops, and colloquia.
+
+## What we ask of partners
+
+Good partnerships take commitment on both sides. We ask partners to:
+
+- Name a point of contact who can meet with us regularly
+- Share context about your organization, your constraints, and the people your work affects
+- Give students and faculty honest feedback along the way
+
+<!-- TODO: decide whether/how to describe any cost-sharing for partners (e.g. modest workshop fees) -->
+
 ---
 
-Have a need that isn't listed here, or not sure where yours fits? That's exactly the kind of conversation we want to have. [Reach out]({{ '/interested/' | relative_url }}) and we'll figure it out together.
+Have a need that isn't listed here? That's exactly the kind of conversation we want to have.
+
+<p><a class="button" href="{{ '/interested/' | relative_url }}">Start a conversation</a></p>

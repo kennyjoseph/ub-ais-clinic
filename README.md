@@ -7,7 +7,7 @@ A small Jekyll site, built to be hosted on GitHub Pages.
 | What | Where |
 |---|---|
 | Faculty / people | `_data/people.yml` (photos go in `assets/img/`) |
-| Page text | `index.md`, `services.md`, `partners.md`, `students.md` |
+| Page text | `index.md`, `services.md`, `projects.md`, `students.md` |
 | Interest form | `interested.html` |
 | Site title, contact info, nav, form endpoint | `_config.yml` |
 | Look and feel | `assets/css/site.css` |
