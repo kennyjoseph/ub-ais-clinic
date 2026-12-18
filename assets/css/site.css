@@ -12,6 +12,9 @@
 
 * { box-sizing: border-box; }
 
+/* Always reserve the scrollbar's space so the centered layout doesn't shift between short and long pages */
+html { overflow-y: scroll; scrollbar-gutter: stable; }
+
 body {
   margin: 0;
   font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
