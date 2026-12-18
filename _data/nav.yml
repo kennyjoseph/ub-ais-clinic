@@ -1,0 +1,13 @@
+# Site menu, in order. (Kept here rather than in _config.yml so `jekyll serve` picks up edits without a restart.)
+- title: About
+  url: /
+- title: How we might help
+  url: /services/
+- title: Partners & projects
+  url: /projects/
+- title: For students
+  url: /students/
+- title: People
+  url: /people/
+- title: Interested?
+  url: /interested/

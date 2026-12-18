@@ -33,19 +33,6 @@ contact:
 # Until this is set, the form page shows an email fallback instead.
 form_endpoint: ""
 
-nav:
-  - title: About
-    url: /
-  - title: How we might help
-    url: /services/
-  - title: Partners & projects
-    url: /projects/
-  - title: For students
-    url: /students/
-  - title: People
-    url: /people/
-  - title: Interested?
-    url: /interested/
 
 plugins:
   - jekyll-redirect-from
