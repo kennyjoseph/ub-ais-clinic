@@ -6,7 +6,7 @@ hero:
   heading: UB AIS Clinic
   text: Practical, responsible help with artificial intelligence for nonprofits, schools, public agencies, and small businesses in Western and Upstate New York.
   button: Tell us about your organization
-  link: /get-involved/
+  link: /interested/
 ---
 
 The UB AIS Clinic is run by the [{{ site.department_name }}]({{ site.department_url }}) (AIS) at the University at Buffalo. Launched in fall 2025 with support from New York State, the department brings together research, training, and community outreach, with a focus on advancing AI for the public good. Our [faculty and staff]({{ '/people/' | relative_url }}) work with community organizations, along with UB students, to answer a practical question: **where, if anywhere, does AI fit in your work, and how can you use it well?**
@@ -29,7 +29,7 @@ You don't need a specific project in mind, or any technical background. A good c
 <div class="cards">
   <div class="card">
     <h3>1. Reach out</h3>
-    <p>Fill out the <a href="{{ '/get-involved/' | relative_url }}">interest form</a> with a few details about your organization and what's on your mind.</p>
+    <p>Fill out the <a href="{{ '/interested/' | relative_url }}">interest form</a> with a few details about your organization and what's on your mind.</p>
   </div>
   <div class="card">
     <h3>2. Talk it through</h3>

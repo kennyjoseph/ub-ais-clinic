@@ -36,4 +36,4 @@ Students may work with faculty and community partners on research about how AI a
 
 ## Interested?
 
-Students interested in clinic projects can contact any of the [clinic faculty]({{ '/people/' | relative_url }}) or use the [interest form]({{ '/get-involved/' | relative_url }}). Choose "I'm a UB student" as your role.
+Students interested in clinic projects can contact any of the [clinic faculty]({{ '/people/' | relative_url }}) or use the [interest form]({{ '/interested/' | relative_url }}). Choose "I'm a UB student" as your role.

@@ -41,8 +41,11 @@ nav:
     url: /students/
   - title: People
     url: /people/
-  - title: Get involved
-    url: /get-involved/
+  - title: Interested?
+    url: /interested/
+
+plugins:
+  - jekyll-redirect-from
 
 exclude:
   - "*.docx"

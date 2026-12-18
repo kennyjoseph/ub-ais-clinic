@@ -51,4 +51,4 @@ AI is changing what jobs require. We'd be interested in working with organizatio
 
 ---
 
-Have a need that isn't listed here, or not sure where yours fits? That's exactly the kind of conversation we want to have. [Reach out]({{ '/get-involved/' | relative_url }}) and we'll figure it out together.
+Have a need that isn't listed here, or not sure where yours fits? That's exactly the kind of conversation we want to have. [Reach out]({{ '/interested/' | relative_url }}) and we'll figure it out together.

@@ -35,4 +35,4 @@ Good partnerships take commitment on both sides. We ask partners to:
 
 <!-- TODO: decide whether/how to describe any cost-sharing for partners (e.g. modest workshop fees) -->
 
-<p><a class="button" href="{{ '/get-involved/' | relative_url }}">Start a conversation</a></p>
+<p><a class="button" href="{{ '/interested/' | relative_url }}">Start a conversation</a></p>
