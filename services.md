@@ -17,6 +17,16 @@ Our partnerships are built on collaboration, reciprocity, and a shared commitmen
 
 Before adopting any tool, it helps to understand where AI might genuinely help, where it might cause harm, and what your staff and clients actually need. We could work with you to map your workflows and goals, and to think through **whether an AI tool is appropriate for your organization** at all.
 
+### Help with AI you're already using
+
+Many organizations have already adopted AI, sometimes formally and sometimes because staff started using tools on their own. If that's you, we might help you:
+
+- Take stock of where and how AI is being used across your organization
+- Check whether a tool is working as intended, including for the people you serve
+- Spot risks around privacy, accuracy, bias, or over-reliance
+- Decide whether to adjust, expand, replace, or stop using a tool
+- Put guidelines and training in place after the fact
+
 ### Staff training and workshops
 
 Organizations are getting very different signals about AI. Some funders and agencies prohibit its use, while others encourage staff to use it wherever it helps. Workshops might cover:
@@ -72,6 +82,10 @@ Faculty and students might partner with you on research into the social impacts 
 
 ### Events and volunteering
 Students and faculty might help with one-time events or ongoing activities such as outreach, educational programming, and pop-up workshops. Partners are always invited to department events, including open houses, workshops, and colloquia.
+
+## Sharing what we learn
+
+Organizations like yours are making difficult tradeoffs about AI, often without much guidance. With your permission, and without sharing anything sensitive, we hope to turn what we learn together into practical resources for other organizations facing similar decisions, and into feedback for the people who design AI tools and write AI policy. You'd have a say in what's shared and how.
 
 ## What we ask of partners
 

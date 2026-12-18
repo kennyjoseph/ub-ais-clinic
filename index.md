@@ -9,9 +9,9 @@ hero:
   link: /interested/
 ---
 
-The UB AIS Clinic is run by the [{{ site.department_name }}]({{ site.department_url }}) (AIS) at the University at Buffalo. Launched in fall 2025 with support from New York State, the department brings together research, training, and community outreach, with a focus on advancing AI for the public good. Our [faculty and staff]({{ '/people/' | relative_url }}) work with community organizations, along with UB students, to answer a practical question: **where, if anywhere, does AI fit in your work, and how can you use it well?**
+The UB AIS Clinic is run by the [{{ site.department_name }}]({{ site.department_url }}) (AIS) at the University at Buffalo. Launched in fall 2025 with support from New York State, the department brings together research, training, and community outreach, with a focus on advancing AI for the public good. Our [faculty and staff]({{ '/people/' | relative_url }}) work with community organizations, along with UB students, to answer practical questions: **where, if anywhere, does AI fit in your work, and how can you use it well?** For organizations already using AI, the question may be how to make it work better, more fairly, or more safely.
 
-Sometimes the answer is a new tool, a staff training, or a clear AI-use policy. Sometimes the answer is that AI isn't the right fit, and that's a useful finding too. We don't sell products. Our goal is to help your organization make informed decisions that serve your mission and the people you work with.
+Sometimes the answer is a new tool, a staff training, or a clear AI-use policy. Sometimes it's adjusting, or stepping back from, a tool you've already adopted. And sometimes the answer is that AI isn't the right fit, and that's a useful finding too. We don't sell products. Our goal is to help your organization make informed decisions that serve your mission and the people you work with.
 
 ## Who we work with
 
@@ -22,7 +22,7 @@ For now the clinic serves organizations in **Western New York and the broader Up
 - Local government and public agencies
 - Small businesses and community groups
 
-You don't need a specific project in mind, or any technical background. A good conversation can start with "We keep hearing about AI and don't know where to begin."
+You don't need a specific project in mind, or any technical background. You might be just starting to think about AI, or you might already be using it and running into questions. A good conversation can start with "We keep hearing about AI and don't know where to begin" or "We rolled out an AI tool and aren't sure it's working."
 
 ## How it works
 
@@ -43,7 +43,7 @@ You don't need a specific project in mind, or any technical background. A good c
 
 ## Why a clinic?
 
-Community engagement is a collaboration between universities and their communities for the mutually beneficial exchange of knowledge and resources, built on partnership and reciprocity.<sup><a href="#fn1" id="ref1">1</a></sup> The clinic follows that model. Organizations get expertise and hands-on support. Students gain real-world experience, and faculty learn how AI is affecting the communities around us.
+Community engagement is a collaboration between universities and their communities for the mutually beneficial exchange of knowledge and resources, built on partnership and reciprocity.<sup><a href="#fn1" id="ref1">1</a></sup> The clinic follows that model. Organizations get expertise and hands-on support. Students gain real-world experience, and faculty learn how AI is affecting the communities around us. With partners' permission, those lessons can also help other organizations facing similar choices, and can inform how AI tools and policies are designed in the future.
 
 [See how we might help &rarr;]({{ '/services/' | relative_url }})
 
